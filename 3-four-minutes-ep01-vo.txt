@@ -1,0 +1,84 @@
+N01 | narrator | This is a story about the most expensive thing you bought today. It wasn't the coffee.
+N02 | narrator | Seven fifty. Card. Tap. Done. Four seconds at the register to buy something you'll finish in six minutes.
+N54 | narrator | It was the same coffee he bought every morning. Same order. Same time. Same four minutes.
+N03 | narrator | That's the version of the story you know.
+N04 | narrator | Here's the other one. What if the receipt showed the real price?
+S01 | sam | Four minutes?
+N05 | narrator | Four minutes. For paper, hot water, and something that smells like a promise.
+S02 | sam | That's not money.
+N06 | narrator | No. It's time. And time is the only currency that never gives change.
+N07 | narrator | At first it looked like a mistake. A sticker on the cup. A printing error.
+N08 | narrator | Then he looked at the man behind him in the queue.
+N47 | narrator | The barista said enjoy, the way you say it to somebody you will never see again.
+N09 | narrator | Eleven minutes. The woman by the window: two days. The kid with the headphones: three weeks. And the kid was smiling about it.
+N10 | narrator | Everything in that room had a second price. The one you pay without noticing.
+N11 | narrator | Outside, it was worse. Or better. He couldn't decide.
+N12 | narrator | The bus ride home: twelve minutes. The dress in the window: two days. The cigarette: eleven minutes, and the man paying for it never once looked at the tag.
+N13 | narrator | Everybody on this street is buying something. Nobody thinks they're spending themselves.
+N14 | narrator | The gym membership he used four times. The phone he queued overnight for. The hospital visit he kept postponing because he was busy.
+N48 | narrator | The app told him he had spent nine hours on his phone this week. He had believed it was five.
+N15 | narrator | It's such a quiet transaction. You never sign anything. You never see a balance.
+N52 | narrator | He counted the rest of the walk. Coffee. Bus. A haircut. Nine days, gone before lunch.
+N16 | narrator | Then, for the first time in his life, Sam looked down.
+S03 | sam | What is that?
+N17 | narrator | A thread. Everyone has one. It starts at your chest and it ends somewhere you can't see. Whatever length is left, that's what you have.
+S04 | sam | How long is mine?
+N18 | narrator | Forty one years. Seven months. Three days.
+S05 | sam | And?
+N19 | narrator | And it's getting shorter while we talk.
+N20 | narrator | That's the part nobody tells you about a clock. It doesn't shout. It just keeps subtracting.
+N21 | narrator | He went back to the cafe. Same barista. Same cup. Except now she was standing very still, and the espresso machine had stopped.
+B01 | broker | You saw the tag.
+S06 | sam | What is this place?
+B02 | broker | It's the same place it's always been. You're just reading the prices now.
+B03 | broker | Nobody spends money, Sam. Money is a receipt. What you actually spend is the hours it took to earn it, and the hours you'll never get back for using it.
+S07 | sam | So the coffee cost me four minutes.
+B04 | broker | The coffee cost you four minutes. The three hours you spent scrolling while you drank it cost you three hours. Same cup. Different bill.
+N22 | narrator | She opened a book that wasn't a book.
+B05 | broker | This is your ledger. Everybody has one. It isn't a punishment. It's just honest.
+N23 | narrator | Four years waiting for someone to give him permission. Two years arguing with people who weren't listening. Nine months planning a thing he never started.
+N53 | narrator | There were names in the margins. People who came in to argue, and left with less.
+N24 | narrator | And then the small ones. The ones that never feel like a purchase.
+N25 | narrator | Eleven minutes in a queue. Six minutes refreshing a page that hadn't changed. Forty minutes watching a stranger live the life he wanted.
+N26 | narrator | On the next shelf there was a thinner book. A man who sold his last month to pay for a car he drove for three weeks.
+B13 | broker | Rule one: nothing here is free. Rule two: nothing here is unfair. Rule three: you agreed the moment you were born.
+S08 | sam | I didn't know I was paying.
+B06 | broker | That's the whole trick. A bill you never see is a bill you never argue with. You only feel it at the end, when the balance is gone and there's nothing left to buy it back with.
+N27 | narrator | She took him to a market that only opens when you stop pretending.
+N28 | narrator | Stalls of hourglasses. Jars of summers. A woman buying two extra hours so she could make it to her son's concert.
+M01 | mother | Two hours. Just two. I'll pay whatever it costs next week.
+M02 | mother | He's seven. He'll never know I was late. That's the point, isn't it?
+B15 | broker | Yes. That's the point.
+N29 | narrator | She paid next week. Everybody does.
+B07 | broker | Time is the only thing anyone here is really shopping for. They just come in wearing the costume of something else.
+S09 | sam | And the ones who can't afford it?
+B08 | broker | They wait. That's the cheapest way to spend it, and the most expensive way to lose it.
+N30 | narrator | At the back of the market there was a counter with no queue.
+B09 | broker | The loan.
+S10 | sam | People borrow time?
+B10 | broker | It's the most popular product in the world. You get the hours up front. You pay at the end, with interest.
+B14 | broker | Ten percent, paid at the end. From the part of your life you were saving for something quiet.
+N49 | narrator | Nobody in the queue asked what happens if you cannot pay. The queue was very quiet about that.
+N31 | narrator | She showed him a man who took the loan.
+N32 | narrator | Thirty four years old. Everything he wanted. Almost no thread left.
+S11 | sam | That's me.
+B11 | broker | That's the version of you who says yes. He's very successful. He's also in a hurry, all the time, forever.
+N33 | narrator | The strange part was that he was still smiling. That's what made it frightening.
+N50 | narrator | Somewhere behind him, the version of him who said yes was still in a hurry.
+N34 | narrator | Sam thought about it. For eleven minutes. He counted them.
+N35 | narrator | Because that's the thing about a loan you pay at the end. It's very easy to sign, and very hard to feel.
+N36 | narrator | He put the cup down. Then he picked it up again.
+S12 | sam | How much for the coffee?
+B12 | broker | Four minutes.
+S13 | sam | Then I'll drink it for four minutes.
+N37 | narrator | Not three hours. Not on autopilot. Four minutes, all of them his.
+N38 | narrator | He sat by the window. He watched the street pay for things. He let the coffee go cold because he was busy being there.
+N39 | narrator | A man outside bought a phone he didn't need. Two days. The woman with the dress walked past the window and didn't stop.
+N40 | narrator | The thread didn't get longer. That was never the deal.
+N41 | narrator | But for the first time in his life, he knew exactly what he was buying.
+N42 | narrator | The coffee was never the price. The autopilot was.
+N43 | narrator | So here's the question. It's the only one that matters.
+N44 | narrator | You have four minutes. Not metaphorically. Actually. Four minutes of your life, and you can't refund them.
+N45 | narrator | What would you spend them on?
+N51 | narrator | And one day he will ask you the same question. Not tonight. Later. When you are not expecting it.
+N46 | narrator | Four minutes. Spend them.
